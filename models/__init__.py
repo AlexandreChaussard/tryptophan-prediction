@@ -1,0 +1,1 @@
+from models.compositional_lasso import CompositionalLogisticRegression
